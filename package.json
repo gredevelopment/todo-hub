@@ -131,9 +131,7 @@
     "@vscode/test-electron": "^2.5.2"
   },
   "overrides": {
-    "glob": {
-      "minimatch": "^11.0.1"
-    },
+    "glob": "^15.0.20",
     "test-exclude": {
       "minimatch": "^11.0.1"
     },
@@ -142,6 +140,9 @@
     },
     "mocha": {
       "minimatch": "^11.0.1"
-    }
+    },
+    "cross-spawn": "^7.1.2",
+    "semver": "^7.8.6",
+    "minimatch@3": "3.1.4"
   }
 }
